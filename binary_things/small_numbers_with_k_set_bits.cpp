@@ -15,9 +15,7 @@ int ncr(int n, int r)
 int small_num_with_k_set_bits(string &s, int &n, int k)
 {
     int i = 0;
-
     int ans = 0;
-
     while (i >= 0)
     {
         while (i >= 0 && s[i] == '0')
@@ -47,6 +45,7 @@ int small_num_with_k_set_bits(string &s, int &n, int k)
 }
 int32_t main()
 {
+    // this function gives you the number of smaller of equal strings that contains k set bits 
     // you have to pass the binary string representation
     // index 0 is lsb;
     int k;
@@ -59,3 +58,6 @@ int32_t main()
     cout << ans << endl;
     return 0;
 }
+
+
+
